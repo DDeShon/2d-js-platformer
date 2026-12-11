@@ -296,8 +296,7 @@ function init() {
       x: 1050,
       y: 515,
       width: 36,
-<<<<<<< HEAD
-      height: 28,
+      height: 2,
     }),
     new Opossum({
       x: 1150,
